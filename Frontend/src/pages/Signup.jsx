@@ -96,7 +96,7 @@ const Signup = () => {
       {statusMessage && <p className="status">{statusMessage}</p>}
       <p>
         Already have an account?{" "}
-        <Link to="/login" className="link">
+        <Link to="/" className="link">
           Sign in
         </Link>
       </p>
